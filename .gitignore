@@ -1,0 +1,7 @@
+.streamlit/*
+__pycache__/
+*.pyc
+venv/
+.venv/
+.DS_Store
+config.toml
